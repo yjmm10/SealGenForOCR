@@ -1,3 +1,5 @@
+
+
 # SealGenForOCR
 
 ## 项目介绍
@@ -57,7 +59,7 @@
     使用 baseLabel.py 将需要做标注的文件放入到`tools\*\sample\*.png`(* 为 Circle, Oval, Person)文件下
     ```shell
     # SealUtil项目目录下
-    python tools\baseLabel.py
+    python tools\autoLabel.py
     # 输出的结果中，mainList中的文件仅需要标注公司名称，otherList中文件仅需要除公司名称外其他名称
     ```
     执行结束后，得到如下目录结构
